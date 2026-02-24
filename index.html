@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luminary Studios</title>
+    <meta name="description"
+        content="Premium photography and cinematic photo editing portfolio. Wedding, portraits, and branding photography.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">LUMINARY</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#editing">Editing</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact" class="btn btn-outline">Book Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Capturing Moments<br>That Tell Stories</h1>
+            <p class="hero-subtitle">Professional photography & expert cinematic color grading.</p>
+            <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+        </div>
+    </header>
+
+    <section id="about" class="about section">
+        <div class="container about-grid">
+            <div class="about-image-wrapper">
+                <img src="assets/How to Create Stunning Double Exposure Images.jpg" alt="Photographer Portrait"
+                    class="about-img">
+                <div class="image-accent"></div>
+            </div>
+            <div class="about-text">
+                <h2 class="section-title">The Art of <br><em>Observation</em></h2>
+                <div class="title-line"></div>
+                <p>Hi, I am Alex. A passionate photographer and colorist based in New York. With over a decade of
+                    experience, I specialize in capturing raw, authentic emotions and transforming them into timeless
+                    cinematic pieces.</p>
+                <p>My approach blends photojournalism with fine-art portraiture, ensuring every frame is not just a
+                    picture, but a feeling. Whether it's a grand wedding or an intimate branding shoot, my focus is on
+                    light, composition, and the unspoken narrative.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-num">10+</span>
+                        <span class="stat-desc">Years Exp.</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">300+</span>
+                        <span class="stat-desc">Weddings</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">50+</span>
+                        <span class="stat-desc">Brands</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio section bg-darker">
+        <div class="container">
+            <h2 class="section-title center">Selected <em>Works</em></h2>
+            <div class="title-line center"></div>
+
+            <div class="portfolio-filters">
+                <a href="#portfolio" class="filter-btn active"
+                    style="text-decoration: none; padding: 0.5rem 1rem;">Overview</a>
+                <a href="wedding.html" class="filter-btn"
+                    style="text-decoration: none; padding: 0.5rem 1rem;">Weddings</a>
+                <a href="portrait.html" class="filter-btn"
+                    style="text-decoration: none; padding: 0.5rem 1rem;">Portraits</a>
+                <a href="branding.html" class="filter-btn"
+                    style="text-decoration: none; padding: 0.5rem 1rem;">Branding</a>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item weddings" data-src="assets/Wedding/wedding.jpg">
+                    <img src="assets/Wedding/wedding.jpg" alt="Wedding Highlight">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Ethereal Vows</h3>
+                            <p>Weddings</p>
+                            <a href="wedding.html"
+                                style="color: var(--accent); font-size: 0.8rem; text-decoration: underline; margin-top: 10px; display: inline-block;">View
+                                Gallery</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item portraits" data-src="assets/Portraits/madelyn-cline.jpg">
+                    <img src="assets/Portraits/madelyn-cline.jpg" alt="Studio Portrait">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Neon Shadows</h3>
+                            <p>Portraits</p>
+                            <a href="portrait.html"
+                                style="color: var(--accent); font-size: 0.8rem; text-decoration: underline; margin-top: 10px; display: inline-block;">View
+                                Gallery</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item branding" data-src="assets/Branding/3d-products-animation.jpg">
+                    <img src="assets/Branding/3d-products-animation.jpg" alt="Minimal Branding">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Minimal Aesthetic</h3>
+                            <p>Branding</p>
+                            <a href="branding.html"
+                                style="color: var(--accent); font-size: 0.8rem; text-decoration: underline; margin-top: 10px; display: inline-block;">View
+                                Gallery</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item weddings" data-src="assets/Wedding/download-10.jpg">
+                    <img src="assets/Wedding/download-10.jpg" alt="Wedding Details">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>The Details</h3>
+                            <p>Weddings</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item portraits" data-src="assets/Portraits/street-photography.jpg">
+                    <img src="assets/Portraits/street-photography.jpg" alt="Male Portrait">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Classic Black & White</h3>
+                            <p>Portraits</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item branding" data-src="assets/Branding/sony-headphones.jpg">
+                    <img src="assets/Branding/sony-headphones.jpg" alt="Camera Product">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Tools of the Trade</h3>
+                            <p>Branding</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="Full Resolution Image">
+    </div>
+
+    <section id="editing" class="editing section">
+        <div class="container center-text">
+            <h2 class="section-title">Color <em>Grading</em></h2>
+            <div class="title-line center"></div>
+            <p class="service-desc">Transforming ordinary captures into cinematic masterpieces with expert color
+                grading.</p>
+
+            <div class="slider-container">
+                <!-- Using a single stunning image, and CSS filters for the 'before' state to guarantee perfect alignment! -->
+                <div class="slider-image before-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1605810230434-7631ac76ec81?q=80&w=1600&auto=format&fit=crop');">
+                    <span class="label">RAW / Flat</span>
+                </div>
+                <div class="slider-image after-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1605810230434-7631ac76ec81?q=80&w=1600&auto=format&fit=crop');">
+                    <span class="label">Graded</span>
+                </div>
+                <div class="slider-handle">
+                    <div class="slider-arrows">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="arrow">
+                            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="arrow">
+                            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services section bg-darker">
+        <div class="container">
+            <h2 class="section-title center">Area of <em>Expertise</em></h2>
+            <div class="title-line center"></div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💍</div>
+                    <h3>Wedding Photography</h3>
+                    <p>Capturing the intimate, unscripted moments of your special day with a timeless, editorial feel.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👤</div>
+                    <h3>Portrait & Editorial</h3>
+                    <p>Striking, mood-driven portraits for individuals, models, and artistic concept shoots.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Brand Storytelling</h3>
+                    <p>Elevating brands with cohesive, high-impact imagery that communicates value and luxury.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Professional Retouching</h3>
+                    <p>High-end skin retouching, color grading, and manipulation for a flawless, cinematic finish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials section">
+        <div class="container">
+            <h2 class="section-title center">Client <em>Stories</em></h2>
+            <div class="title-line center"></div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="t-text">Working with Alex was a dream. The photos look like they belong in a luxury
+                        magazine. The attention to detail and lighting is unmatched.</p>
+                    <div class="t-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=150&auto=format&fit=crop"
+                            alt="Client">
+                        <div>
+                            <h4>Sarah & James</h4>
+                            <span>Wedding Clients</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="t-text">The color grading transformed our campaign. Alex completely understood our
+                        brand's
+                        dark and moody aesthetic and delivered beyond expectations.</p>
+                    <div class="t-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop"
+                            alt="Client">
+                        <div>
+                            <h4>Michael Roze</h4>
+                            <span>Creative Director</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section bg-darker">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2 class="section-title">Let's Create <br><em>Together</em></h2>
+                <div class="title-line"></div>
+                <p>Available for assignments worldwide. Whether it's a wedding, editorial shoot, or campaign, I'd love
+                    to hear your vision.</p>
+                <div class="contact-details">
+                    <p><strong>Email:</strong> <a href="mailto:hello@luminary.studio">hello@luminary.studio</a></p>
+                    <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+                    <p><strong>Studio:</strong> 124 Creative Arts Blvd, New York, NY</p>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="event-type">
+                            <option value="">Select Shoot Type</option>
+                            <option value="wedding">Wedding / Elopement</option>
+                            <option value="portrait">Portrait / Editorial</option>
+                            <option value="branding">Commercial / Branding</option>
+                            <option value="editing">Color Grading Services</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">LUMINARY</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Behance</a>
+                <a href="#">LinkedIn</a>
+            </div>
+            <div class="author-credits" style="margin: 2rem 0; color: var(--text-muted); font-size: 0.9rem;">
+                <p>Website Designed & Developed By Mohammed Shamil VP</p>
+                <p>UI/UX Designer & Visual Creative</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem; font-style: italic;">Specializing in modern web
+                    experiences, branding, and visual storytelling.</p>
+            </div>
+            <p class="copyright">&copy; 2026 Luminary Studios | All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

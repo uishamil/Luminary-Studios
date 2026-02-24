@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portrait Portfolio | Luminary</title>
+    <meta name="description" content="Cinematic portrait photography portfolio by Shamil.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <style>
+        .page-hero {
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(10, 10, 10, 0.3) 0%, rgba(10, 10, 10, 1) 100%), url('assets/Portraits/madelyn-cline.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin-top: 80px;
+        }
+
+        .page-title {
+            font-size: 4rem;
+            animation: fadeUp 1s ease 0.2s both;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">LUMINARY</a>
+            <ul class="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#portfolio">Portfolio</a></li>
+                <li><a href="index.html#editing">Editing</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#contact" class="btn btn-outline">Book Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Portrait <em>Gallery</em></h1>
+            <div class="title-line center"></div>
+        </div>
+    </header>
+
+    <section class="portfolio section bg-main">
+        <div class="container">
+            <!-- Back to Home Button -->
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <a href="index.html#portfolio" class="btn btn-outline">← Back to Overview</a>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item"
+                    data-src="assets/Portraits/from-the-archives-but-with-a-twist-this-time-upscaled-and-enhanced-with-magnific-ai.jpg">
+                    <img src="assets/Portraits/from-the-archives-but-with-a-twist-this-time-upscaled-and-enhanced-with-magnific-ai.jpg"
+                        alt="Portrait Capture">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Portrait</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item"
+                    data-src="assets/Portraits/photoshoot-in-collaboration-with-philthywear-models-cljschmitz-phashenbremer-leximehringer-shot-with-canonusa-r5.jpg">
+                    <img src="assets/Portraits/photoshoot-in-collaboration-with-philthywear-models-cljschmitz-phashenbremer-leximehringer-shot-with-canonusa-r5.jpg"
+                        alt="Portrait Capture">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Portrait</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-src="assets/Portraits/download-3.jpg">
+                    <img src="assets/Portraits/download-3.jpg" alt="Portrait Capture">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Portrait</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-src="assets/Portraits/street-photography.jpg">
+                    <img src="assets/Portraits/street-photography.jpg" alt="Portrait Capture">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Portrait</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-src="assets/Portraits/download-1.jpg">
+                    <img src="assets/Portraits/download-1.jpg" alt="Portrait Capture">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Portrait</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-src="assets/Portraits/download-2.jpg">
+                    <img src="assets/Portraits/download-2.jpg" alt="Portrait Capture">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Portrait</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-src="assets/Portraits/download-17.jpg">
+                    <img src="assets/Portraits/download-17.jpg" alt="Portrait Capture">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Portrait</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-src="assets/Portraits/madelyn-cline.jpg">
+                    <img src="assets/Portraits/madelyn-cline.jpg" alt="Portrait Capture">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Portrait</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item"
+                    data-src="assets/Portraits/makeup-blunders-to-skip-for-your-best-look-ever.jpg">
+                    <img src="assets/Portraits/makeup-blunders-to-skip-for-your-best-look-ever.jpg"
+                        alt="Portrait Capture">
+                    <div class="overlay">
+                        <div class="overlay-text">
+                            <h3>Beauty Portrait</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="Full Resolution Image">
+    </div>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">LUMINARY</div>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Behance</a>
+                <a href="#">LinkedIn</a>
+            </div>
+            <div class="author-credits" style="margin: 2rem 0; color: var(--text-muted); font-size: 0.9rem;">
+                <p>Website Designed & Developed By Mohammed Shamil VP</p>
+                <p>UI/UX Designer & Visual Creative</p>
+                <p style="margin-top: 0.5rem; font-size: 0.8rem; font-style: italic;">Specializing in modern web
+                    experiences, branding, and visual storytelling.</p>
+            </div>
+            <p class="copyright">&copy; 2026 Luminary Studios | All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
